@@ -71,6 +71,11 @@ python demo/gradio_demo.py
 2. Flutter App
 The Flutter integration code is provided in `app/lib/prescription_check.dart`. The APK is available in the repository root (or via Google Drive link). The app uses `tflite_flutter` to run the model offline.
 
+**### 3. Android APK
+**Download the APK from Google Drive: [Download APK]
+https://drive.google.com/file/d/1bsd4EBXtlB1uYPAj7LzVj0DN9yQ5ndgK/view?usp=drive_link
+The app works offline and uses the TFLite model for predictions.
+
 Additional Features (Task 10)
 Live Demo: Gradio web interface (demo/gradio_demo.py)
 
