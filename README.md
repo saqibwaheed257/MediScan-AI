@@ -69,7 +69,7 @@ pip install -r requirements.txt
 python demo/gradio_demo.py
 
 2. Flutter App
-Open app/flutter_app/ in Android Studio / VS Code and run on an emulator or physical device. The .tflite model runs offline inside the app.
+The Flutter integration code is provided in `app/lib/prescription_check.dart`. The APK is available in the repository root (or via Google Drive link). The app uses `tflite_flutter` to run the model offline.
 
 Additional Features (Task 10)
 Live Demo: Gradio web interface (demo/gradio_demo.py)
